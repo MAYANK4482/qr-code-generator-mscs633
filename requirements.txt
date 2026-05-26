@@ -1,0 +1,11 @@
+# MSCS-633 — Hands-On Assignment 2: QR Code Generator
+# Python runtime: 3.10+ (developed and tested on 3.12.3)
+#
+# Install with:
+#   pip install -r requirements.txt
+
+# qrcode — core QR-code generation (Reed-Solomon error correction, version auto-selection)
+qrcode==8.2
+
+# Pillow — image backend used by qrcode to render PNG files
+Pillow==10.3.0
